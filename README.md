@@ -1,6 +1,6 @@
 # TRIA 6N Architecture
 
-**[✅ Lean 4 Verified · Lean 4 検証通過](research/n6-6n/lean4/)** — N6 three-cell minimum / N6の最小構成は3素子
+**[✅ Lean 4 Verified · Lean 4 検証通過](research/n6-6n/lean4/)** — Three N6 cells cover all 19,683 functions. Two cannot. / 全19,683関数の実現にはN6が最小3素子
 
 **DAI-TRIA · Experimental research · Preprints, not externally peer reviewed**
 
