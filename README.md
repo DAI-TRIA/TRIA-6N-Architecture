@@ -11,6 +11,12 @@
 
 [TRIA project / 総合案内](https://github.com/DAI-TRIA/TRIA-project) · [BF16 compression and tools / 可逆圧縮と実験キット](https://github.com/DAI-TRIA/TRIA-Weight-Compression)
 
+[![Orbit — ray-traced rigid bodies in TRIA Compute RS 5D proto16](https://raw.githubusercontent.com/DAI-TRIA/TRIA-project/19fb2ba74adcd9e52d63f139706a16134ef97631/docs/proto16/Orbit.jpg)](https://github.com/DAI-TRIA/TRIA-project/tree/main/docs/proto16)
+
+**Orbit · TRIA Compute RS 5D proto16** — [Motion demos and scene files / 動作GIFと入力JSON](https://github.com/DAI-TRIA/TRIA-project/tree/main/docs/proto16)  
+Development build preview. The papers above document earlier experiments.  
+開発版の描画例です。上記の論文は先行する実験を報告しています。
+
 ## English
 
 TRIA began as a project aimed at running AI on Android. As the research developed, we found that its small ternary operators could be studied independently of AI applications. This repository collects the architecture research: from elementary three-valued decisions, through connected computational units, to logical time and typed coordinates.
