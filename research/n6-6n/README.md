@@ -1,5 +1,7 @@
 # N6 / 6N research: from ternary operators to structured computation
 
+**N6 / 6N v1.1 · Zenodo DOI** [10.5281/zenodo.25843024](https://doi.org/10.5281/zenodo.25843024) · Reserved until publication / 公開前の予約番号
+
 **DAI-TRIA · Research preprint, not submitted for publication or externally peer reviewed · 2026-12-31**
 
 [English](#english) · [日本語](#日本語) · [Papers / 論文](#papers--論文) · [Reproduction / 再現](#reproduction--再現)
