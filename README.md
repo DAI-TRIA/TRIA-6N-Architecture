@@ -1,5 +1,7 @@
 # TRIA 6N Architecture
 
+**[✅ Lean 4 Verified · Lean 4 検証通過](research/n6-6n/lean4/)** — N6 three-cell minimum / N6の最小構成は3素子
+
 **DAI-TRIA · Experimental research · Preprints, not externally peer reviewed**
 
 [English](#english) · [日本語](#日本語) · [Papers / 論文](#papers--論文) · [Reproduction / 再現](#reproduction--再現)
