@@ -18,6 +18,7 @@ A Lean 4 proof checks every three-cell witness on all nine inputs. The bound is 
 
 | Read first / 論文を選ぶ | English | 日本語 |
 | :-- | :-- | :-- |
+| **N6 / 6N v1.1** · Lean 4 verification of Theorem 3 / 定理3の形式検証 | [PDF](research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.1-EN.pdf) | [PDF](research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.1-JA.pdf) |
 | **6N-5D** · A programmable fifth coordinate / 意味を切り替えられる第5軸 | [PDF](research/6n-5d/TRIA-6N-5D-Formal-Preprint-v1.0-EN.pdf) | [PDF](research/6n-5d/TRIA-6N-5D-Formal-Preprint-v1.0-JA.pdf) |
 | **Tetra-4D** · Memory across time / 時間をまたぐ記憶制御 | [PDF](research/tetra-4d/TRIA-Tetra-4D-Formal-Preprint-v1.0-EN.pdf) | [PDF](research/tetra-4d/TRIA-Tetra-4D-Formal-Preprint-v1.0-JA.pdf) |
 
@@ -81,7 +82,7 @@ TRIAは当初、AndroidでAIを動かすことを目指して開発を始めま�
 
 | Study / 研究 | English | 日本語 | Data / 再現資料 |
 |---|---|---|---|
-| N6 / 6N integrated preprint / 統合論文 | [PDF](research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.0-EN.pdf) | [PDF](research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.0-JA.pdf) | [Index / 研究一覧](research/n6-6n/README.md) |
+| N6 / 6N v1.1 · Lean 4 / 統合論文 | [PDF](research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.1-EN.pdf) | [PDF](research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.1-JA.pdf) | [Index / 研究一覧](research/n6-6n/README.md) |
 | Architecture specification / 仕様草案 | [PDF](research/n6-6n/TRIA-6N-r1-SPEC-EN.pdf) | [PDF](research/n6-6n/TRIA-6N-r1-SPEC-JA.pdf) | [Earlier studies / 既往研究](research/n6-6n/README.md#papers--論文) |
 | Tetra-4D v1.0 | [PDF](research/tetra-4d/TRIA-Tetra-4D-Formal-Preprint-v1.0-EN.pdf) | [PDF](research/tetra-4d/TRIA-Tetra-4D-Formal-Preprint-v1.0-JA.pdf) | [ZIP](research/tetra-4d/TRIA-Tetra-4D-Formal-Preprint-v1.0-DAI-TRIA.zip) |
 | 6N-5D v1.0 | [PDF](research/6n-5d/TRIA-6N-5D-Formal-Preprint-v1.0-EN.pdf) | [PDF](research/6n-5d/TRIA-6N-5D-Formal-Preprint-v1.0-JA.pdf) | [ZIP](research/6n-5d/TRIA-6N-5D-Formal-Preprint-v1.0-DAI-TRIA.zip) |

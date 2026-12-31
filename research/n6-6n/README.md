@@ -40,7 +40,8 @@ The integrated paper distinguishes mathematical proofs, exhaustive functional ch
 
 | Study / 研究 | English | 日本語 |
 |---|---|---|
-| Integrated formal preprint v1.0 / 統合学術論文（最新版） | [PDF](TRIA-N6-6N-Integrated-Preprint-v1.0-EN.pdf) | [PDF](TRIA-N6-6N-Integrated-Preprint-v1.0-JA.pdf) |
+| **Integrated preprint v1.1 · Lean 4** / **統合論文・定理3の形式検証** | [PDF](TRIA-N6-6N-Integrated-Preprint-v1.1-EN.pdf) | [PDF](TRIA-N6-6N-Integrated-Preprint-v1.1-JA.pdf) |
+| Integrated preprint v1.0 / 統合論文（原版） | [PDF](TRIA-N6-6N-Integrated-Preprint-v1.0-EN.pdf) | [PDF](TRIA-N6-6N-Integrated-Preprint-v1.0-JA.pdf) |
 | Architecture research v0.1-r1 / アーキテクチャ研究 | [PDF](TRIA-6N-r1-PAPER-EN.pdf) | [PDF](TRIA-6N-r1-PAPER-JA.pdf) |
 | Architecture draft specification v0.1-r1 / 規範仕様の草案 | [PDF](TRIA-6N-r1-SPEC-EN.pdf) | [PDF](TRIA-6N-r1-SPEC-JA.pdf) |
 | Functional expressivity v0.1 / 演算汎用性研究 | [PDF](TRIA-N6-6N-Expressivity-PAPER-EN.pdf) | [PDF](TRIA-N6-6N-Expressivity-PAPER-JA.pdf) |
@@ -52,7 +53,11 @@ The earlier papers are frozen historical research documents; the integrated prep
 
 ## Reproduction / 再現
 
-**[Integrated research and verification archive (ZIP)](TRIA-N6-6N-Integrated-Formal-Preprint-v1.0-Review-Candidate-DAI-TRIA.zip)** · 9,494,216 bytes
+The v1.1 PDFs open with a [Lean 4 verification supplement](lean4/) for Theorem 3. The original v1.0 text and page numbers follow unchanged.
+
+v1.1 の巻頭に定理3の[形式検証結果と再現手順](lean4/)を追加しました。本文とページ番号は v1.0 のままです。
+
+**[Original v1.0 research archive / 原版 (ZIP)](TRIA-N6-6N-Integrated-Formal-Preprint-v1.0-Review-Candidate-DAI-TRIA.zip)** · 9,494,216 bytes
 
 Contains bilingual editable manuscripts, PDF and HTML, generated TeX candidates, 11 reproducible figures and their data, evidence registers, finite witnesses and verification scripts. The integrated reproduction suite and figures were independently exercised. Some historical benchmark inputs or executables are not distributed; the archived timing observations are explicitly distinguished from independent functional replays. A self-contained SharedMix checker reconstructs the synthetic circuits from the included closure witnesses. Generated TeX is supplied for editing; the included PDFs use the documented PDF renderer.
 
