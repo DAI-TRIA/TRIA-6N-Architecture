@@ -5,7 +5,7 @@ ded66eb1236867aee320d4bd890c5f052f40dc6f1898d7aa9afab19fa60d1876  research/6n-5d
 a6192771550840af506016377d9c2b4e07a54b7af4a84af6428c2c0e9502f67e  research/6n-5d/TRIA-6N-5D-Formal-Preprint-v1.0-EN.pdf
 79c54b49896b6f2a3d433f7887903f5678da205a568e735e29d7079cfa83e7e6  research/6n-5d/TRIA-6N-5D-Formal-Preprint-v1.0-JA.pdf
 9e4bd4ee7018127f24ccad95cea6c14137ca18a599c74e85b90a2724b1b9ebd6  research/n6-6n/README.md
-ae7a0d5604d5cd1269e9d14560b422b74f0f07ca0c13140cd77a89e9d788c3d6  research/n6-6n/SHA256SUMS.txt
+921372a2398688daa1cc97a14acd60df47fa99c663ee73d4cd568ce8069a92bb  research/n6-6n/SHA256SUMS.txt
 378999e01460eb460b6c5dfc816f6fe5258e94bb3865f593e2f9beb213d3b108  research/n6-6n/TRIA-6N-r1-PAPER-EN.pdf
 3854e7a39240bb73abcacd248094edd70324d024e62da2b5c8ddc3eb0947a5bf  research/n6-6n/TRIA-6N-r1-PAPER-JA.pdf
 64f32e416eb0f4a0b15f17ae9576cc8512bced0bd14424000b5bccee37f1a213  research/n6-6n/TRIA-6N-r1-SPEC-EN.pdf
@@ -23,4 +23,4 @@ a7107fbcb5f0109e8e76808d94d46bccf2f486e7f2b6bca0222423854ff08e5f  research/tetra
 9da253cfa5cb62d4cd3a0bb7e956ae40fcf06708a9607c0520aa8e0f02cc3e31  research/tetra-4d/TRIA-Tetra-4D-Formal-Preprint-v1.0-DAI-TRIA.zip
 4d9c6f029bf5bba9b46663d95a000ba2c5a6600e3f4d4108b18f85fec2c25fc8  research/tetra-4d/TRIA-Tetra-4D-Formal-Preprint-v1.0-EN.pdf
 61c24651a5b416941ee889d41f5dd91947f60fca81ee17d74791a827b7d69f7b  research/tetra-4d/TRIA-Tetra-4D-Formal-Preprint-v1.0-JA.pdf
-4015613c452297a7aa94fca18dba444817d977b6065cb5cf563384054ee236e9  MANIFEST.tsv
+95adfccc3b15ad0e5698e7b48df80828d493df1518fb74dc5159f9609e986bc7  MANIFEST.tsv
