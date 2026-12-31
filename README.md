@@ -4,6 +4,16 @@
 
 [English](#english) · [日本語](#日本語) · [Papers / 論文](#papers--論文) · [Reproduction / 再現](#reproduction--再現)
 
+## 19,683 functions. Three N6 cells. Two fall short.
+
+**二入力三値関数の全19,683通りを、三つのN6で実現。二つでは届かない。**
+
+A Lean 4 proof checks every three-cell witness on all nine inputs. The bound is tight for feed-forward circuits with independently configurable cells, selectable ordered inputs, signal reuse and no external constants.
+
+三角面の各素子で係数と入力順を個別に選び、信号の分岐・再利用を許す。外部定数も記憶も使わないこの条件で、全関数を網羅するために必要な最小素子数は **3** です。
+
+[Proof and reproduction / 証明と再現手順](research/n6-6n/lean4/) · [Three suffice / 十分性](research/n6-6n/lean4/Tria/Face.lean) · [Why two fail / 下限](research/n6-6n/lean4/Tria/Minimum.lean)
+
 | Read first / 論文を選ぶ | English | 日本語 |
 | :-- | :-- | :-- |
 | **6N-5D** · A programmable fifth coordinate / 意味を切り替えられる第5軸 | [PDF](research/6n-5d/TRIA-6N-5D-Formal-Preprint-v1.0-EN.pdf) | [PDF](research/6n-5d/TRIA-6N-5D-Formal-Preprint-v1.0-JA.pdf) |

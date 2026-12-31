@@ -4,6 +4,14 @@
 
 [English](#english) · [日本語](#日本語) · [Papers / 論文](#papers--論文) · [Reproduction / 再現](#reproduction--再現)
 
+## Lean 4 verification / 形式検証
+
+**Three cells suffice, and two cannot cover all 19,683 functions.** The counterexample returns 0 on (−1, −1) and −1 everywhere else. All 236,196 ordered two-cell configurations fail on at least one input.
+
+**三素子で十分であり、二素子では全関数を網羅できません。** 反例は (−1, −1) のときだけ 0、ほかの8入力では −1 を返す関数です。二素子の全236,196設定で、必ずどこかの入力が一致しません。
+
+[Model, assumptions and build instructions / 配線条件と再現手順](lean4/) · [Build log / 検証ログ](lean4/verification.log)
+
 ## English
 
 The purpose of these investigations is to determine what a small, precisely defined ternary operator can compute, how its physical-connectivity constraints affect finite circuit expressivity, and when mathematical structure can replace large lookup tables.

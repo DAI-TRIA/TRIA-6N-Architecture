@@ -1,0 +1,6 @@
+name = "Tria"
+version = "0.1.0"
+defaultTargets = ["Tria"]
+
+[[lean_lib]]
+name = "Tria"

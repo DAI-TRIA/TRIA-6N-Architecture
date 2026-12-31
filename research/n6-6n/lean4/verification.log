@@ -1,0 +1,39 @@
+Tria/Basic.lean: OK
+Tria/Data.lean: OK
+Tria/Face.lean: OK
+Tria/Minimum.lean: OK
+Tria/Witness.lean: OK
+Tria.lean: OK
+generate.py: OK
+data/face.csv: OK
+data/n6.csv: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+Tria/Basic.lean: OK
+Tria/Data.lean: OK
+Tria/Face.lean: OK
+Tria/Minimum.lean: OK
+Tria/Witness.lean: OK
+Tria.lean: OK
+generate.py: OK
+data/face.csv: OK
+data/n6.csv: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+✔ [2/8] Built Tria.Witness
+✔ [3/8] Built Tria.Data
+ℹ [4/8] Built Tria.Basic
+info: ././././Tria/Basic.lean:24:0: 'Tria.coefficients' does not depend on any axioms
+info: ././././Tria/Basic.lean:31:0: 'Tria.cells' depends on axioms: [propext]
+info: ././././Tria/Basic.lean:32:0: 'Tria.agrees' depends on axioms: [propext]
+info: ././././Tria/Basic.lean:33:0: 'Tria.distinct' depends on axioms: [propext]
+ℹ [5/8] Built Tria.Face
+info: ././././Tria/Face.lean:39:0: 'Tria.complete' depends on axioms: [propext, Lean.ofReduceBool]
+ℹ [6/8] Built Tria.Minimum
+info: ././././Tria/Minimum.lean:16:0: 'Tria.one_insufficient' depends on axioms: [propext, Lean.ofReduceBool]
+info: ././././Tria/Minimum.lean:17:0: 'Tria.two_insufficient' depends on axioms: [propext, Lean.ofReduceBool]
+✔ [7/8] Built Tria
+Build completed successfully.
