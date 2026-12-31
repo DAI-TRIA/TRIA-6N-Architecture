@@ -2,7 +2,7 @@
 
 **[✅ Lean 4 Verified · Lean 4 検証通過](research/n6-6n/lean4/)** — Three N6 cells cover all 19,683 functions. Two cannot. / 全19,683関数の実現にはN6が最小3素子
 
-**N6 / 6N v1.1 · Zenodo DOI** [10.5281/zenodo.25843024](https://doi.org/10.5281/zenodo.25843024) · Reserved until publication / 公開前の予約番号
+**N6 / 6N v1.1 · Zenodo DOI** [10.5281/zenodo.25843024](https://doi.org/10.5281/zenodo.25843024) · [Published on Zenodo / 公開済み](https://zenodo.org/records/25843024)
 
 **DAI-TRIA · Experimental research · Preprints, not externally peer reviewed**
 
