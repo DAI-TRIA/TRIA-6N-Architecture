@@ -4,6 +4,13 @@
 
 [English](#english) · [日本語](#日本語) · [Papers / 論文](#papers--論文) · [Reproduction / 再現](#reproduction--再現)
 
+| Read first / 論文を選ぶ | English | 日本語 |
+| :-- | :-- | :-- |
+| **6N-5D** · A programmable fifth coordinate / 意味を切り替えられる第5軸 | [PDF](research/6n-5d/TRIA-6N-5D-Formal-Preprint-v1.0-EN.pdf) | [PDF](research/6n-5d/TRIA-6N-5D-Formal-Preprint-v1.0-JA.pdf) |
+| **Tetra-4D** · Memory across time / 時間をまたぐ記憶制御 | [PDF](research/tetra-4d/TRIA-Tetra-4D-Formal-Preprint-v1.0-EN.pdf) | [PDF](research/tetra-4d/TRIA-Tetra-4D-Formal-Preprint-v1.0-JA.pdf) |
+
+[TRIA project / 総合案内](https://github.com/DAI-TRIA/TRIA-project) · [BF16 compression and tools / 可逆圧縮と実験キット](https://github.com/DAI-TRIA/TRIA-Weight-Compression)
+
 ## English
 
 TRIA began as a project aimed at running AI on Android. As the research developed, we found that its small ternary operators could be studied independently of AI applications. This repository collects the architecture research: from elementary three-valued decisions, through connected computational units, to logical time and typed coordinates.
