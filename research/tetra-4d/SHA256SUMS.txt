@@ -1,0 +1,3 @@
+9da253cfa5cb62d4cd3a0bb7e956ae40fcf06708a9607c0520aa8e0f02cc3e31  TRIA-Tetra-4D-Formal-Preprint-v1.0-DAI-TRIA.zip
+4d9c6f029bf5bba9b46663d95a000ba2c5a6600e3f4d4108b18f85fec2c25fc8  TRIA-Tetra-4D-Formal-Preprint-v1.0-EN.pdf
+61c24651a5b416941ee889d41f5dd91947f60fca81ee17d74791a827b7d69f7b  TRIA-Tetra-4D-Formal-Preprint-v1.0-JA.pdf
